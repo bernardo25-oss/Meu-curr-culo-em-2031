@@ -1,4 +1,5 @@
 # Meu-curriculo-em-2031
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % LaTeX Template: Curriculum Vitae
 %
